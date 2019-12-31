@@ -1,4 +1,4 @@
-# Graphics modification: brand clocks
+# Graphics modification: Famous clocks
 
 ## Tribute to Bentley Breitling clock
 
