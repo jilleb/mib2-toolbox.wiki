@@ -38,7 +38,7 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 - Put the SD-card with the dumps in your computer.
 - Extract the images.mcf from your Skin folder, using the extract-mcf.py tool
 - Find the graphics you want to replace. The number of this image is different for each skin and firmware version!
-- Make sure the backgrounds are 384x384. Otherwise, you need to resize the graphics.  See the table below for the right resolutions for each image/firmware type
+- Check if the original background graphics are 384x384. If this is not the case, you need to resize the graphics.  See the table below for the right resolutions for each image/firmware type
 - Replace the background, seconds/minutes/hours hand graphics (see the table below which graphic is which number on which firmware) by the graphics shown up here
 - Repack the images.mcf by using the compress-mcf.py tool
 - Put the new images.mcf on the SD-card, in the right folder.
