@@ -5,6 +5,7 @@
 ![Breitling clock (384x384)](https://i.imgur.com/N0sOqZN.png)
 
 Graphics for G13 units (clock backgrounds sized 384x384)
+
 | Image  | Graphic |
 | ------------- | ------------- |
 | Clock center | ![Center](https://i.imgur.com/c7tY5no.png)  |
@@ -22,6 +23,7 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 ![Rolex Explorer tribute (384x384)](https://i.imgur.com/SI2esFS.png)
 
 Graphics for G13 units (clock backgrounds sized 384x384)
+
 | Image  | Graphic |
 | ------------- | ------------- |
 | Clock center | ![Center](https://i.imgur.com/hX4t5WX.png)  |
@@ -41,3 +43,25 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 - Put the new images.mcf on the SD-card, in the right folder.
 - Install it by using the Green Menu toolbox.
 - Enjoy
+
+
+
+## Firmware versions, skin number and image ID
+
+| Firmware  | Skin number | Image ID | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| VW 1367  | skin 1  | img_2475.png |  Clock 1 background  |
+| VW 1367  | skin 1  | img_2476.png |  Clock 2 background  |
+| VW 1367  | skin 1  | img_2480.png |  Clock 3 background  |
+| VW 1367  | skin 1  | img_1046.png |  Clock 1 center  |
+| VW 1367  | skin 1  | img_1047.png |  Clock 2 center  |
+| VW 1367  | skin 1  | img_1048.png |  Clock 3 center  |
+| VW 1367  | skin 1  | img_2161.png |  Clock 1 seconds  |
+| VW 1367  | skin 1  | img_2164.png |  Clock 2 seconds  |
+| VW 1367  | skin 1  | img_2167.png|  Clock 3 seconds  |
+| VW 1367  | skin 1  | img_2162.png |  Clock 1 minutes|
+| VW 1367  | skin 1  | img_2165.png |  Clock 2 minutes|
+| VW 1367  | skin 1  | img_2168.png|  Clock 3 minutes|
+| VW 1367  | skin 1  | img_2163.png |  Clock 1 hours|
+| VW 1367  | skin 1  | img_2166.png |  Clock 2 hours|
+| VW 1367  | skin 1  | img_2169.png|  Clock 3 hours|
