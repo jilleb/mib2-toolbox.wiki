@@ -83,4 +83,9 @@ In this table you will find the right ID for each of the graphics. It could be y
 | VW 1187  | skin 1  | img_1981.png |  Clock 1 hours| 42 x 286 |
 | VW 1187  | skin 1  | img_1984.png |  Clock 2 hours| 42 x 286 |
 | VW 1187  | skin 1  | img_1987.png|  Clock 3 hours| 42 x 286 |
+| Seat 1447  | skin 4  | img_1902.png |  Clock 1 background  | 287 x 287 |
+| Seat 1447  | skin 4  | unknown |  Clock 1 center  | unknown |
+| Seat 1447  | skin 4  | img_1475.png |  Clock 1 seconds  | 42 x 287 |
+| Seat 1447  | skin 4  | img_1476.png |  Clock 1 minutes| 42 x 287 |
+| Seat 1447  | skin 4  | img_1477.png |  Clock 1 hours| 42 x 287 |
 
