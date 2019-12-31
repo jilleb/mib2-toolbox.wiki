@@ -38,6 +38,7 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 - Put the SD-card with the dumps in your computer.
 - Extract the images.mcf from your Skin folder, using the extract-mcf.py tool
 - Find the graphics you want to replace. The number of this image is different for each skin and firmware version!
+- Make sure the backgrounds are 384x384. Otherwise, you need to resize the graphics.  See the table below for the right resolutions for each image/firmware type
 - Replace the background, seconds/minutes/hours hand graphics (see the table below which graphic is which number on which firmware) by the graphics shown up here
 - Repack the images.mcf by using the compress-mcf.py tool
 - Put the new images.mcf on the SD-card, in the right folder.
@@ -46,22 +47,40 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 
 
 
-## Firmware versions, skin number and image ID
+## Firmware versions, skins and image properties
 
-| Firmware  | Skin number | Image ID | Description |
-| ------------- | ------------- | ------------- | ------------- |
-| VW 1367  | skin 1  | img_2475.png |  Clock 1 background  |
-| VW 1367  | skin 1  | img_2476.png |  Clock 2 background  |
-| VW 1367  | skin 1  | img_2480.png |  Clock 3 background  |
-| VW 1367  | skin 1  | img_1046.png |  Clock 1 center  |
-| VW 1367  | skin 1  | img_1047.png |  Clock 2 center  |
-| VW 1367  | skin 1  | img_1048.png |  Clock 3 center  |
-| VW 1367  | skin 1  | img_2161.png |  Clock 1 seconds  |
-| VW 1367  | skin 1  | img_2164.png |  Clock 2 seconds  |
-| VW 1367  | skin 1  | img_2167.png|  Clock 3 seconds  |
-| VW 1367  | skin 1  | img_2162.png |  Clock 1 minutes|
-| VW 1367  | skin 1  | img_2165.png |  Clock 2 minutes|
-| VW 1367  | skin 1  | img_2168.png|  Clock 3 minutes|
-| VW 1367  | skin 1  | img_2163.png |  Clock 1 hours|
-| VW 1367  | skin 1  | img_2166.png |  Clock 2 hours|
-| VW 1367  | skin 1  | img_2169.png|  Clock 3 hours|
+In this table you will find the right ID for each of the graphics. It could be your graphic needs resizing for your specific firmware. See the correct resolution down here:
+
+| Firmware  | Skin number | Image ID | Description | Resolution |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| VW 1367  | skin 1  | img_2475.png |  Clock 1 background  | 384 x 384 |
+| VW 1367  | skin 1  | img_2476.png |  Clock 2 background  | 384 x 384 |
+| VW 1367  | skin 1  | img_2480.png |  Clock 3 background  | 384 x 384 |
+| VW 1367  | skin 1  | img_1046.png |  Clock 1 center  | 58 x 58 |
+| VW 1367  | skin 1  | img_1047.png |  Clock 2 center  | 58 x 58 |
+| VW 1367  | skin 1  | img_1048.png |  Clock 3 center  | 58 x 58 |
+| VW 1367  | skin 1  | img_2161.png |  Clock 1 seconds  | 58 x 384 |
+| VW 1367  | skin 1  | img_2164.png |  Clock 2 seconds  | 58 x 384 |
+| VW 1367  | skin 1  | img_2167.png|  Clock 3 seconds  | 58 x 384 |
+| VW 1367  | skin 1  | img_2162.png |  Clock 1 minutes| 58 x 384 |
+| VW 1367  | skin 1  | img_2165.png |  Clock 2 minutes| 58 x 384 |
+| VW 1367  | skin 1  | img_2168.png|  Clock 3 minutes| 58 x 384 |
+| VW 1367  | skin 1  | img_2163.png |  Clock 1 hours| 58 x 384 |
+| VW 1367  | skin 1  | img_2166.png |  Clock 2 hours| 58 x 384 |
+| VW 1367  | skin 1  | img_2169.png|  Clock 3 hours| 58 x 384 |
+| VW 1187  | skin 1  | img_2261.png |  Clock 1 background  | 285 x 286 |
+| VW 1187  | skin 1  | img_2262.png |  Clock 2 background  | 285 x 286 |
+| VW 1187  | skin 1  | img_2266.png |  Clock 3 background  | 285 x 286 |
+| VW 1187  | skin 1  | img_1049.png |  Clock 1 center  | 42 x 42 |
+| VW 1187  | skin 1  | img_1050.png |  Clock 2 center  | 42 x 42 |
+| VW 1187  | skin 1  | img_1051.png |  Clock 3 center  | 42 x 42 |
+| VW 1187  | skin 1  | img_1979.png |  Clock 1 seconds  | 42 x 286 |
+| VW 1187  | skin 1  | img_1982.png |  Clock 2 seconds  | 42 x 286 |
+| VW 1187  | skin 1  | img_1985.png|  Clock 3 seconds  | 42 x 286 |
+| VW 1187  | skin 1  | img_1980.png |  Clock 1 minutes| 42 x 286 |
+| VW 1187  | skin 1  | img_1983.png |  Clock 2 minutes| 42 x 286 |
+| VW 1187  | skin 1  | img_1986.png|  Clock 3 minutes| 42 x 286 |
+| VW 1187  | skin 1  | img_1981.png |  Clock 1 hours| 42 x 286 |
+| VW 1187  | skin 1  | img_1984.png |  Clock 2 hours| 42 x 286 |
+| VW 1187  | skin 1  | img_1987.png|  Clock 3 hours| 42 x 286 |
+
