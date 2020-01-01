@@ -49,72 +49,72 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 
 ## Firmware versions, skins and image properties
 
-In this table you will find the right ID for each of the graphics. It could be your graphic needs resizing for your specific firmware. See the correct resolution down here:
+In this table you will find the right ID for each of the graphics. It could be your graphic needs resizing for your specific firmware. See the correct resolution down here. Note: G13 = MIB2.5 (9.2" screen), G11 = MIB2 (8" screen). G11 has lower resolutions.
 
-| Firmware  | Skin number | Image ID | Description | Resolution |
+| Firmware  | Skin number | Image file| Description | Resolution |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| VW 1367  | skin 1  | img_2475.png |  Clock 1 background  | 384 x 384 |
-| VW 1367  | skin 1  | img_2476.png |  Clock 2 background  | 384 x 384 |
-| VW 1367  | skin 1  | img_2480.png |  Clock 3 background  | 384 x 384 |
-| VW 1367  | skin 1  | img_1046.png |  Clock 1 center  | 58 x 58 |
-| VW 1367  | skin 1  | img_1047.png |  Clock 2 center  | 58 x 58 |
-| VW 1367  | skin 1  | img_1048.png |  Clock 3 center  | 58 x 58 |
-| VW 1367  | skin 1  | img_2161.png |  Clock 1 seconds  | 58 x 384 |
-| VW 1367  | skin 1  | img_2164.png |  Clock 2 seconds  | 58 x 384 |
-| VW 1367  | skin 1  | img_2167.png|  Clock 3 seconds  | 58 x 384 |
-| VW 1367  | skin 1  | img_2162.png |  Clock 1 minutes| 58 x 384 |
-| VW 1367  | skin 1  | img_2165.png |  Clock 2 minutes| 58 x 384 |
-| VW 1367  | skin 1  | img_2168.png|  Clock 3 minutes| 58 x 384 |
-| VW 1367  | skin 1  | img_2163.png |  Clock 1 hours| 58 x 384 |
-| VW 1367  | skin 1  | img_2166.png |  Clock 2 hours| 58 x 384 |
-| VW 1367  | skin 1  | img_2169.png|  Clock 3 hours| 58 x 384 |
-| VW 1187  | skin 1  | img_2261.png |  Clock 1 background  | 285 x 286 |
-| VW 1187  | skin 1  | img_2262.png |  Clock 2 background  | 285 x 286 |
-| VW 1187  | skin 1  | img_2266.png |  Clock 3 background  | 285 x 286 |
-| VW 1187  | skin 1  | img_1049.png |  Clock 1 center  | 42 x 42 |
-| VW 1187  | skin 1  | img_1050.png |  Clock 2 center  | 42 x 42 |
-| VW 1187  | skin 1  | img_1051.png |  Clock 3 center  | 42 x 42 |
-| VW 1187  | skin 1  | img_1979.png |  Clock 1 seconds  | 42 x 286 |
-| VW 1187  | skin 1  | img_1982.png |  Clock 2 seconds  | 42 x 286 |
-| VW 1187  | skin 1  | img_1985.png|  Clock 3 seconds  | 42 x 286 |
-| VW 1187  | skin 1  | img_1980.png |  Clock 1 minutes| 42 x 286 |
-| VW 1187  | skin 1  | img_1983.png |  Clock 2 minutes| 42 x 286 |
-| VW 1187  | skin 1  | img_1986.png|  Clock 3 minutes| 42 x 286 |
-| VW 1187  | skin 1  | img_1981.png |  Clock 1 hours| 42 x 286 |
-| VW 1187  | skin 1  | img_1984.png |  Clock 2 hours| 42 x 286 |
-| VW 1187  | skin 1  | img_1987.png|  Clock 3 hours| 42 x 286 |
-| Seat 1447  | skin 4  | img_1902.png |  Clock 1 background  | 287 x 287 |
-| Seat 1447  | skin 4  | unknown |  Clock 1 center  | unknown |
-| Seat 1447  | skin 4  | img_1475.png |  Clock 1 seconds  | 42 x 287 |
-| Seat 1447  | skin 4  | img_1476.png |  Clock 1 minutes| 42 x 287 |
-| Seat 1447  | skin 4  | img_1477.png |  Clock 1 hours| 42 x 287 |
-| Skoda 1440  | skin 1  | img_2145.png |  Clock 1 background  | 384 x 384 |
-| Skoda 1440  | skin 1  | img_899.png |  Clock 1 center  | 58 x 58 |
-| Skoda 1440  | skin 1  | unknown |  Clock 1 seconds  | 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 1 minutes| 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 1 hours| 58 x 384 |
-| Skoda 1440  | skin 1  | img_2146.png |  Clock 2 background  | 384 x 384 |
-| Skoda 1440  | skin 1  | img_900.png |  Clock 2 center  | 58 x 58 |
-| Skoda 1440  | skin 1  | unknown |  Clock 2 seconds  | 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 2 minutes| 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 2 hours| 58 x 384 |
-| Skoda 1440  | skin 1  | img_2148.png |  Clock 3 background  | 384 x 384 |
-| Skoda 1440  | skin 1  | img_901.png |  Clock 3 center  | 58 x 58 |
-| Skoda 1440  | skin 1  | unknown |  Clock 3 seconds  | 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 3 minutes| 58 x 384 |
-| Skoda 1440  | skin 1  | unknown |  Clock 3 hours| 58 x 384 |
-| Skoda 1440  | skin 2  | img_2148.png |  Clock 1 background  | 384 x 384 |
-| Skoda 1440  | skin 2  | img_899.png |  Clock 1 center  | 58 x 58 |
-| Skoda 1440  | skin 2  | unknown |  Clock 1 seconds  | 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 1 minutes| 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 1 hours| 58 x 384 |
-| Skoda 1440  | skin 2  | img_2149.png |  Clock 2 background  | 384 x 384 |
-| Skoda 1440  | skin 2  | img_900.png |  Clock 2 center  | 58 x 58 |
-| Skoda 1440  | skin 2  | unknown |  Clock 2 seconds  | 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 2 minutes| 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 2 hours| 58 x 384 |
-| Skoda 1440  | skin 2  | img_2151.png |  Clock 3 background  | 384 x 384 |
-| Skoda 1440  | skin 2  | img_901.png |  Clock 3 center  | 58 x 58 |
-| Skoda 1440  | skin 2  | unknown |  Clock 3 seconds  | 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 3 minutes| 58 x 384 |
-| Skoda 1440  | skin 2  | unknown |  Clock 3 hours| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2475.png |  Clock 1 background  | 384 x 384 |
+| VW 1367 (G13) | skin 1  | img_2476.png |  Clock 2 background  | 384 x 384 |
+| VW 1367 (G13) | skin 1  | img_2480.png |  Clock 3 background  | 384 x 384 |
+| VW 1367 (G13) | skin 1  | img_1046.png |  Clock 1 center  | 58 x 58 |
+| VW 1367 (G13) | skin 1  | img_1047.png |  Clock 2 center  | 58 x 58 |
+| VW 1367 (G13) | skin 1  | img_1048.png |  Clock 3 center  | 58 x 58 |
+| VW 1367 (G13) | skin 1  | img_2161.png |  Clock 1 seconds  | 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2164.png |  Clock 2 seconds  | 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2167.png|  Clock 3 seconds  | 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2162.png |  Clock 1 minutes| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2165.png |  Clock 2 minutes| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2168.png|  Clock 3 minutes| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2163.png |  Clock 1 hours| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2166.png |  Clock 2 hours| 58 x 384 |
+| VW 1367 (G13) | skin 1  | img_2169.png|  Clock 3 hours| 58 x 384 |
+| VW 1187 (G11) | skin 1  | img_2261.png |  Clock 1 background  | 285 x 286 |
+| VW 1187 (G11) | skin 1  | img_2262.png |  Clock 2 background  | 285 x 286 |
+| VW 1187 (G11) | skin 1  | img_2266.png |  Clock 3 background  | 285 x 286 |
+| VW 1187 (G11) | skin 1  | img_1049.png |  Clock 1 center  | 42 x 42 |
+| VW 1187 (G11) | skin 1  | img_1050.png |  Clock 2 center  | 42 x 42 |
+| VW 1187 (G11) | skin 1  | img_1051.png |  Clock 3 center  | 42 x 42 |
+| VW 1187 (G11) | skin 1  | img_1979.png |  Clock 1 seconds  | 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1982.png |  Clock 2 seconds  | 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1985.png|  Clock 3 seconds  | 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1980.png |  Clock 1 minutes| 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1983.png |  Clock 2 minutes| 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1986.png|  Clock 3 minutes| 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1981.png |  Clock 1 hours| 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1984.png |  Clock 2 hours| 42 x 286 |
+| VW 1187 (G11) | skin 1  | img_1987.png|  Clock 3 hours| 42 x 286 |
+| Seat 1447 (G11) | skin 4  | img_1902.png |  Clock 1 background  | 287 x 287 |
+| Seat 1447 (G11) | skin 4  | unknown |  Clock 1 center  | unknown |
+| Seat 1447 (G11) | skin 4  | img_1475.png |  Clock 1 seconds  | 42 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1476.png |  Clock 1 minutes| 42 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1477.png |  Clock 1 hours| 42 x 287 |
+| Skoda 1440 (G13) | skin 1  | img_2145.png |  Clock 1 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_899.png |  Clock 1 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_2146.png |  Clock 2 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_900.png |  Clock 2 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 2 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 2 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 2 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_2148.png |  Clock 3 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_901.png |  Clock 3 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_2148.png |  Clock 1 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_899.png |  Clock 1 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 1 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 1 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 1 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_2149.png |  Clock 2 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_900.png |  Clock 2 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 2 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 2 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 2 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_2151.png |  Clock 3 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 2  | img_901.png |  Clock 3 center  | 58 x 58 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 3 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 3 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 2  | unknown |  Clock 3 hours| 58 x 384 |
