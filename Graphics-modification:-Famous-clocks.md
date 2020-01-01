@@ -1,5 +1,8 @@
 # Graphics modification: Famous clocks
 
+Find all needed files here:
+[https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Famous%20clocks](/Modifications/Graphics/Famous clocks/)
+
 ## Tribute to Bentley Breitling clock
 
 ![Breitling clock (384x384)](https://i.imgur.com/N0sOqZN.png)
