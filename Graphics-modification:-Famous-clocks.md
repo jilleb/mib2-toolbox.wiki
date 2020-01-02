@@ -91,16 +91,16 @@ In this table you will find the right ID for each of the graphics. It could be y
 | Seat 1447 (G11) | skin 4  | img_1475.png |  Clock 1 seconds  | 42 x 287 |
 | Seat 1447 (G11) | skin 4  | img_1476.png |  Clock 1 minutes| 42 x 287 |
 | Seat 1447 (G11) | skin 4  | img_1477.png |  Clock 1 hours| 42 x 287 |
-| Skoda 1440 (G13) | skin 1  | img_2145.png |  Clock 1 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_2148.png |  Clock 1 background  | 384 x 384 |
 | Skoda 1440 (G13) | skin 1  | img_899.png |  Clock 1 center  | 58 x 58 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 seconds  | 58 x 384 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 minutes| 58 x 384 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 1 hours| 58 x 384 |
-| Skoda 1440 (G13) | skin 1  | img_2148.png |  Clock 3 background  | 384 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_1750.png |  Clock 1 seconds  | 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_1751.png |  Clock 1 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_1752.png |  Clock 1 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_2146.png |  Clock 3 background  | 384 x 384 |
 | Skoda 1440 (G13) | skin 1  | img_901.png |  Clock 3 center  | 58 x 58 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 seconds  | 58 x 384 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 minutes| 58 x 384 |
-| Skoda 1440 (G13) | skin 1  | unknown |  Clock 3 hours| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | not available |  Clock 3 seconds  | - |
+| Skoda 1440 (G13) | skin 1  | img_1748.png |  Clock 3 minutes| 58 x 384 |
+| Skoda 1440 (G13) | skin 1  | img_1749.png |  Clock 3 hours| 58 x 384 |
 | Skoda 1163 (G13) | skin 1  | img_2155.png |  Clock 1 background  | 384 x 384 |
 | Skoda 1163 (G13) | skin 1  | img_901.png |  Clock 1 center  | 58 x 58 |
 | Skoda 1163 (G13) | skin 1  | img_1750.png |  Clock 1 seconds  | 58 x 384 |
