@@ -35,6 +35,27 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 | Seconds| ![Seconds](https://i.imgur.com/gst2c7s.png)  |
 | Background| ![Background](https://i.imgur.com/UWc4Mri.png)  |
 
+***
+
+## Tribute to TAG Heuer Carrera Calibre 5
+
+![TAG Heuer (384x384)](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_example.png?raw=true)
+
+
+Graphics for G13 units (clock backgrounds sized 384x384)
+
+| Image  | Graphic |
+| ------------- | ------------- |
+| Clock center | ![Center](https://i.imgur.com/c7tY5no.png)  |
+| Hours | ![Hours](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_hours.png?raw=true)  |
+| Minutes| ![Minutes](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_minutes.png?raw=true)  |
+| Seconds| ![Seconds](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_seconds.png?raw=true)  |
+| Background| ![Background](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_background.png?raw=true)  |
+
+
+
+***
+
 
 ## How to use
 - Dump the skin files from the Green Menu by using the MIB2-Toolbox
