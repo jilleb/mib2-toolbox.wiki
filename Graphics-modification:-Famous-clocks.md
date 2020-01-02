@@ -46,7 +46,7 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 
 | Image  | Graphic |
 | ------------- | ------------- |
-| Clock center | ![Center](https://i.imgur.com/c7tY5no.png)  |
+| Clock center | ![Center](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_center.png?raw=true)  |
 | Hours | ![Hours](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_hours.png?raw=true)  |
 | Minutes| ![Minutes](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_minutes.png?raw=true)  |
 | Seconds| ![Seconds](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_seconds.png?raw=true)  |
