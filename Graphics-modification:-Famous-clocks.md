@@ -55,7 +55,22 @@ Graphics for G13 units (clock backgrounds sized 384x384)
 
 
 ***
+## Tribute to Командирские watches:
 
+![Командирские (384x384)](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/komandirskie_example.png?raw=true)
+
+
+Graphics for G13 units (clock backgrounds sized 384x384)
+
+| Image  | Graphic |
+| ------------- | ------------- |
+| Clock center | ![Center](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/tagheuer_center.png?raw=true)  |
+| Hours | ![Hours](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/komandirskie_hours.png?raw=true)  |
+| Minutes| ![Minutes](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/komandirskie_minutes.png?raw=true)  |
+| Seconds| ![Seconds](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/komandirskie_seconds.png?raw=true)  |
+| Background| ![Background](https://github.com/jilleb/mib2-toolbox/blob/master/Modifications/Graphics/Famous%20clocks/komandirskie_background.png?raw=true)  |
+
+***
 
 ## How to use
 - Dump the skin files from the Green Menu by using the MIB2-Toolbox
