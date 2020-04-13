@@ -21,7 +21,7 @@ The get this behaviour you only need to change one file in your desired skin. Fo
 | Old | ![Old](https://user-images.githubusercontent.com/55631413/79053038-90f2cc80-7c3a-11ea-928e-91e06f7e3d3e.png)  |
 
 ### Skin-File
-If you haven´t done any modifications to your skins and you only want this change you can use the provided `images.mcf` -files for your skin and simply overwrite them trough the toolbox.
+If you haven´t done any modifications to your skins and you only want this change, you can use the provided `images.mcf`-files for your skin and simply overwrite them trough the toolbox. You need to be on firmware `1409`!
 
 | Skin | File|
 | ------------- | ------------- |
@@ -29,4 +29,4 @@ If you haven´t done any modifications to your skins and you only want this chan
 | skin4 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin4)  |
 | skin5 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin5)  |
 
-If there are other filenames used in other formwares we will add those infos and files here.
+If there are other filenames used in other firmwares we will add those infos and files here.
