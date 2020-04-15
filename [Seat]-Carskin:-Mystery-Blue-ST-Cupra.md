@@ -1,11 +1,13 @@
 # Carskin for Mystery Blue Seat Leon ST Cupra MY2019
-⚠️ **This guide is based on the firmware `1409`and the provided files are only suitable for this firmware.** ⚠️ _More firmware variations may be added in the future_
+⚠️ **This guide is based on the firmware `1409` and the provided files are only suitable for this firmware.** ⚠️ _More firmware variations may be added in the future_
 
 🔍 All needed files can be found here: `/Modifications/Graphics/Seat/Carskins/ST/Mystery Blue/1409` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue/1409)
 
 ***
 ## Overview
-I´ve created a skin for my particular car and if your car surprinsigly matches my spec you can use this skin too or use my images to modify it to your car. I´ve changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
+I´ve created a skin for my own car and if your car surprinsigly matches my spec you can use this skin too or use my images to modify it to your car. I´ve changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
+
+The images works out of the box for firmware `1409` but you can also use them in other firmwares. You only need to find the according images in your firmware and overwrite them. 
 
 ![Teaser](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue/1409/img_638.png)
 
