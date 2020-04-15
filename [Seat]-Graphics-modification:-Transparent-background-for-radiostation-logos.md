@@ -1,5 +1,5 @@
 # Transparent Radiostation-Logos for Seat
-⚠️ This guide is based on the firmware `1409` and the provided files are only suitable for Seat.
+⚠️ **This guide is based on the firmware `1409` and the provided files are only suitable for Seat.** ⚠️
 
 🔍 All needed files are here: `/Modifications/Graphics/Seat/Transparent Radiostation-Background` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background).
 
