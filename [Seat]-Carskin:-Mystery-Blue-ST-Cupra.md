@@ -5,7 +5,7 @@
 
 ***
 ## Overview
-I´ve created a skin for my own car and if your car surprinsigly matches my spec you can use this skin too or use my images to modify it to your car. I´ve changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
+I´ve created a skin for my own car and if your car surprisingly matches my spec you can use this skin too or use my images to modify it to your car. I´ve changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
 
 The images works out of the box for firmware `1409` but you can also use them in other firmwares. You only need to find the according images in your firmware and overwrite them. 
 
