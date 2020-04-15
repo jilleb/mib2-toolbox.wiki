@@ -27,7 +27,7 @@ Spec overview:
 2. Extract the `skin0` with the script `extract-mcf` found in `/Tools/`
 3. Overwrite the extracted images in `skin0` with the new images (double check before overwriting if images looks similar!)
 4. Compress your skin with the script `compress-mcf` found in `/Tools/`
-5. Use the Toolbox Greenmenu option to replace your skin0 on the unit
+5. Use the Toolbox Greenmenu option to replace your `skin0` on the unit
 6. Restart the unit
 7. Done 
 
