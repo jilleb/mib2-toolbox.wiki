@@ -15,18 +15,18 @@ After:
 ### Manually
 The get this behaviour you only need to change one file in your desired skin. For firmware `1409` it´s the image `img_1494.png`. Attention: Filename need to be exactly the same!
 
-| Image  | Graphic |
-| ------------- | ------------- |
-| Revised | ![Revised](https://user-images.githubusercontent.com/55631413/79053057-a9fb7d80-7c3a-11ea-8cf5-7ef04796ca8b.png) |
-| Old | ![Old](https://user-images.githubusercontent.com/55631413/79053038-90f2cc80-7c3a-11ea-928e-91e06f7e3d3e.png)  |
+| Image  | Graphic | Name | Firmware |
+| ------------- | ------------- | ------------- | ------------- |
+| Revised | ![Revised](https://user-images.githubusercontent.com/55631413/79053057-a9fb7d80-7c3a-11ea-8cf5-7ef04796ca8b.png) | img_1494.png | 1409 |
+| Old | ![Old](https://user-images.githubusercontent.com/55631413/79053038-90f2cc80-7c3a-11ea-928e-91e06f7e3d3e.png)  | img_1494.png | 1409 |
 
 ### Skin-File
 If you haven´t done any modifications to your skins and you only want this change, you can use the provided `images.mcf`-files for your skin and simply overwrite them trough the toolbox. You need to be on firmware `1409`!
 
-| Skin | File|
-| ------------- | ------------- |
-| skin1 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin1)  |
-| skin4 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin4)  |
-| skin5 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin5)  |
+| Firmware | Skin | File|
+| ------------- | ------------- | ------------- |
+| 1409 | skin1 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin1)  |
+| 1409 | skin4 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin4)  |
+| 1409 | skin5 | [images.mcf](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background/skin5)  |
 
 If there are other filenames used in other firmwares we will add those infos and files here.
