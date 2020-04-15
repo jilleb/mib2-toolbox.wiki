@@ -39,7 +39,7 @@ Download: [images.mcf](https://drive.google.com/open?id=1qBsPOKZs6u9u1FqB5QCySu9
 1. Download the `images.mcf` file
 2. Copy it to your Toolbox equipped SD in the folder `/Skinfiles/skin0/`
 3. Open the Greenmenu
-4. Go to customisation and choose skin
+4. Go to customization and choose skin
 5. Overwrite the `skin0`
 6. Reboot the unit
 
