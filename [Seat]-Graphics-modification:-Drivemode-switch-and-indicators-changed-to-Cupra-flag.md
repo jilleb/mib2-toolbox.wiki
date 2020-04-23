@@ -17,5 +17,5 @@ There are three images which needs to be changed in `skin4`. The listed filename
 | Image | Filename 1447 | Filename 1409 | Usage |
 | --- | --- | --- | --- |
 | ![Button-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_1529.png) | img_1528.png | img_1529.png | Button image |
-| ![Indicator-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_564.png) (yes the icon is white and so it´s super hard to see) | img_564.png | img_564.png | Indicator icon |
+| ![Indicator-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_564.png) (yes the icon is grey-ish and so it´s super hard to see) | img_564.png | img_564.png | Indicator icon |
 | ![Drivemode-Picture](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_2030.png) | img_2029.png | img_2030.png | Drivemode picture | 
