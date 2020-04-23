@@ -1,5 +1,5 @@
 # Carskin for Mystery Blue Seat Leon ST Cupra MY2019
-⚠️ **This guide is based on the firmware `1409`. For other firmwares you need to rename the filenames to your specific ones.** ⚠️ _Currently filenames also available for firmwares: `1219`_
+⚠️ **This guide is based on the firmware `1409`. For other firmwares you need to rename the filenames to your specific ones.** ⚠️ _Currently filenames also available for firmwares: `1219 , 1447`_
 
 🔍 All needed files can be found here: `/Modifications/Graphics/Seat/Carskins/ST/Mystery Blue/...` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue)
 
@@ -7,7 +7,7 @@
 ## Overview
 I´ve created a skin for my own car and if your car surprisingly matches my spec you can use this skin too or use my images to modify it to your car. I´ve changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
 
-The images works out of the box for firmware `1409` but you can also use them in other firmwares. You only need to find the according images in your firmware and overwrite them. Some additional firmwares are listed and added to the files but they aren´t tested.
+The images works out of the box for firmware `1409` and `1447` but you can also use them in other firmwares. You only need to find the according images in your firmware and overwrite them. Some additional firmwares are listed and added to the files but they aren´t tested.
 
 ![Teaser](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue/1409/img_638.png)
 
@@ -32,7 +32,7 @@ Spec overview:
 7. Done 
 
 ### Skin-File
-You can use this already compressed skinfile to overwrite your skin if you havent done any changes yourself to skin0 before. Bare in mind this will only work with firmware `1409`!
+You can use this already compressed skinfile to overwrite your skin if you havent done any changes yourself to skin0 before. Bare in mind this will only work with firmware `1409` and `1447`!
 
 Download: [images.mcf](https://drive.google.com/open?id=1qBsPOKZs6u9u1FqB5QCySu9xJr-A6w90)
 
@@ -44,7 +44,7 @@ Download: [images.mcf](https://drive.google.com/open?id=1qBsPOKZs6u9u1FqB5QCySu9
 6. Reboot the unit
 
 ## Images & Usage
-| Image | FW 1409 | FW 1219* | Additional Info |
+| Image | FW 1447 & 1409 | FW 1219* | Additional Info |
 | --- | --- | --- | --- |
 | ![Backview small](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue/1409/img_232.png) | img_232.png | img_153.png | Can´t find this image activly used in the system. Maybe used in smaller screens than 8". |
 | ![Topview small](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue/1409/img_391.png) | img_391.png | img_277.png | Used as PDC overlay when using RVC - [Demo](https://i.imgur.com/b2jphO5.jpg) |
