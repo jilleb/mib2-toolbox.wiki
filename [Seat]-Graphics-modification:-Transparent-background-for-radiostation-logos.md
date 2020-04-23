@@ -1,7 +1,11 @@
 # Transparent Radiostation-Logos for Seat
 ⚠️ **This guide is based on the firmware `1409` and the provided files are only suitable for Seat.** ⚠️
 
+ℹ️ _Currently filenames are also available for firmwares: `1447`_
+
 🔍 All needed files are here: `/Modifications/Graphics/Seat/Transparent Radiostation-Background` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Transparent%20Radiostation-Background).
+
+***
 
 With this revised version of the background-image for radiostation-logos you can make them appear transparent.
 
