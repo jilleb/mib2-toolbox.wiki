@@ -1,4 +1,6 @@
-⚠️ This guide is based on the firmware `1409` and the provided files are only suitable for Seat. ⚠️
+⚠️ **This guide is based on the firmware `1409` and the provided files are only suitable for Seat.** ⚠️
+
+ℹ️ _Currently filenames are also available for firmwares: `1447`_
 
 🔍 All needed files are here: `/Modifications/Graphics/Seat/Drivemode Cupra-Flag` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag).
 
