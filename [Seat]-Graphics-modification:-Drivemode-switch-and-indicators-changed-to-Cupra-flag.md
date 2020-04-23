@@ -14,8 +14,8 @@ Gallery with the before and after screenshots: [Click me](https://imgur.com/a/yf
 ## How To
 There are three images which needs to be changed in `skin4`. The listed filenames are based on firmware `1409`! If you`re on another firmware you need to change the filenames to your matching ones.
 
-| Image | Filename | Usage |
-| --- | --- | --- |
-| ![Button-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_1529.png) | img_1529.png | Button image |
-| ![Indicator-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_564.png) (yes the icon is white and so it´s super hard to see) | img_564.png | Indicator icon |
-| ![Drivemode-Picture](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_2030.png) | img_2030.png | Drivemode picture | 
+| Image | Filename 1447 | Filename 1409 | Usage |
+| --- | --- | --- | --- |
+| ![Button-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_1529.png) | img_1528.png | img_1529.png | Button image |
+| ![Indicator-Icon](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_564.png) (yes the icon is white and so it´s super hard to see) | img_564.png | img_564.png | Indicator icon |
+| ![Drivemode-Picture](https://raw.githubusercontent.com/jilleb/mib2-toolbox/master/Modifications/Graphics/Seat/Drivemode%20Cupra-Flag/skin4/img_2030.png) | img_2029.png | img_2030.png | Drivemode picture | 
