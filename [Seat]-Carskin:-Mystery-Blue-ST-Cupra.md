@@ -1,7 +1,7 @@
 # Carskin for Mystery Blue Seat Leon ST Cupra MY2019
 ⚠️ **This guide is based on the firmware `1409`. For other firmwares you need to rename the filenames to your specific ones.** ⚠️ 
 
-ℹ️  _Currently filenames also available for firmwares: `1219` , `1447`_
+ℹ️  _Currently filenames are also available for firmwares: `1219` , `1447`_
 
 🔍 All needed files can be found here: `/Modifications/Graphics/Seat/Carskins/ST/Mystery Blue/...` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue)
 
