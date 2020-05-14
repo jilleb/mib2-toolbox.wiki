@@ -1,5 +1,7 @@
 Welcome to the MIB2-High toolbox wiki!
 
+# Research:
+- [Resarching the MIB filesystems](https://github.com/jilleb/mib2-toolbox/wiki/Research)
 
 # Modifications:
 
