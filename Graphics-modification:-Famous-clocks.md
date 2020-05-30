@@ -158,8 +158,8 @@ In this table you will find the right ID for each of the graphics. It could be y
 | Seat 1409 (G11) | skin 4  | img_1903.png |  Clock 4 background  | 287 x 287 |
 | Seat 1409 (G11) | skin 4  | img_680.png |  Clock 4 center | 43 x 43 |
 | Seat 1409 (G11) | skin 4  | img_1485.png |  Clock 4 hours | 43 x 287 |
-| Seat 1409 (G11) | skin 4  | img_1486.png |  Clock 4 minutes | 42 x 287 |
-| Seat 1409 (G11) | skin 4  | img_1484.png |  Clock 4 seconds | 42 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1486.png |  Clock 4 minutes | 43 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1484.png |  Clock 4 seconds | 43 x 287 |
 | Skoda 1440 (G13) | skin 1  | img_2148.png |  Clock 1 background  | 384 x 384 |
 | Skoda 1440 (G13) | skin 1  | img_899.png |  Clock 1 center  | 58 x 58 |
 | Skoda 1440 (G13) | skin 1  | img_1750.png |  Clock 1 seconds  | 58 x 384 |
