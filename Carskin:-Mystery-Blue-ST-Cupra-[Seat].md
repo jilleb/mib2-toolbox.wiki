@@ -3,7 +3,7 @@
 
 ℹ️  _Currently filenames are also available for firmwares: `1219`, `1338`, `1447`_
 
-🔍 All needed files can be found here: `/Modifications/Graphics/Seat/Carskins/ST/Mystery Blue/...` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue)
+🔍 All needed files can be found here: `/Modifications/Graphics/Seat/Carskins/ST/Mystery Blue/` or [click](https://github.com/jilleb/mib2-toolbox/tree/master/Modifications/Graphics/Seat/Carskins/ST/Mystery%20Blue)
 
 ***
 I've created a skin for my own car and if your car surprisingly matches my spec you can use this skin too or use my images to modify it to your car. I've changed every image of the car to my spec, i.e. added the panorama roof. I also changed the interieur images from manual to DSG and added the virtual cockpit with content (Cupra-View).
