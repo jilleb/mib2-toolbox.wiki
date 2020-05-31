@@ -128,18 +128,18 @@ In this table you will find the right ID for each of the graphics. It could be y
 | Seat 1447 (G11) | skin 4  | not available |  Clock 1 seconds | - |
 | Seat 1447 (G11) | skin 4  | img_1907.png |  Clock 2 background  | 287 x 287 |
 | Seat 1447 (G11) | skin 4  | img_681.png |  Clock 2 center | 43 x 43 |
-| Seat 1447 (G11) | skin 4  | img_1486.png |  Clock 2 hours | 43 x 287 |
-| Seat 1447 (G11) | skin 4  | img_1487.png |  Clock 2 minutes | 43 x 287 |
-| Seat 1447 (G11) | skin 4  | img_1488.png |  Clock 2 seconds | 43 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1487.png |  Clock 2 hours | 43 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1488.png |  Clock 2 minutes | 43 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1485.png |  Clock 2 seconds | 43 x 287 |
 | Seat 1447 (G11) | skin 4  | img_1906.png |  Clock 3 background  | 287 x 287 |
 | Seat 1447 (G11) | skin 4  | not available |  Clock 3 center | - |
-| Seat 1447 (G11) | skin 4  | img_1476.png |  Clock 3 hours | 42 x 287 |
-| Seat 1447 (G11) | skin 4  | img_1477.png |  Clock 3 minutes | 42 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1477.png |  Clock 3 hours | 42 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1476.png |  Clock 3 minutes | 42 x 287 |
 | Seat 1447 (G11) | skin 4  | not available |  Clock 3 seconds | - |
 | Seat 1447 (G11) | skin 4  | img_1902.png |  Clock 4 background  | 287 x 287 |
 | Seat 1447 (G11) | skin 4  | img_680.png |  Clock 4 center | 43 x 43 |
-| Seat 1447 (G11) | skin 4  | img_1484.png |  Clock 4 hours | 43 x 287 |
-| Seat 1447 (G11) | skin 4  | img_1485.png |  Clock 4 minutes | 43 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1485.png |  Clock 4 hours | 43 x 287 |
+| Seat 1447 (G11) | skin 4  | img_1484.png |  Clock 4 minutes | 43 x 287 |
 | Seat 1447 (G11) | skin 4  | img_1483.png |  Clock 4 seconds | 43 x 287 |
 | Seat 1409 (G11) | skin 4  | img_1906.png |  Clock 1 background  | 287 x 287 |
 | Seat 1409 (G11) | skin 4  | not available |  Clock 1 center | - |
@@ -147,19 +147,38 @@ In this table you will find the right ID for each of the graphics. It could be y
 | Seat 1409 (G11) | skin 4  | not available |  Clock 1 seconds | - |
 | Seat 1409 (G11) | skin 4  | img_1908.png |  Clock 2 background  | 287 x 287 |
 | Seat 1409 (G11) | skin 4  | img_681.png |  Clock 2 center | 43 x 43 |
-| Seat 1409 (G11) | skin 4  | img_1487.png |  Clock 2 hours | 43 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1489.png |  Clock 2 hours | 43 x 287 |
 | Seat 1409 (G11) | skin 4  | img_1488.png |  Clock 2 minutes | 43 x 287 |
-| Seat 1409 (G11) | skin 4  | img_1489.png |  Clock 2 seconds | 43 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1487.png |  Clock 2 seconds | 43 x 287 |
 | Seat 1409 (G11) | skin 4  | img_1907.png |  Clock 3 background  | 287 x 287 |
 | Seat 1409 (G11) | skin 4  | not available |  Clock 3 center | - |
-| Seat 1409 (G11) | skin 4  | img_1477.png |  Clock 3 hours | 42 x 287 |
-| Seat 1409 (G11) | skin 4  | img_1478.png |  Clock 3 minutes | 42 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1478.png |  Clock 3 hours | 42 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1477.png |  Clock 3 minutes | 42 x 287 |
 | Seat 1409 (G11) | skin 4  | not available |  Clock 3 seconds | - |
 | Seat 1409 (G11) | skin 4  | img_1903.png |  Clock 4 background  | 287 x 287 |
 | Seat 1409 (G11) | skin 4  | img_680.png |  Clock 4 center | 43 x 43 |
-| Seat 1409 (G11) | skin 4  | img_1485.png |  Clock 4 hours | 43 x 287 |
-| Seat 1409 (G11) | skin 4  | img_1486.png |  Clock 4 minutes | 43 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1486.png |  Clock 4 hours | 43 x 287 |
+| Seat 1409 (G11) | skin 4  | img_1485.png |  Clock 4 minutes | 43 x 287 |
 | Seat 1409 (G11) | skin 4  | img_1484.png |  Clock 4 seconds | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1905.png |  Clock 1 background  | 287 x 287 |
+| Seat 1338 (G11) | skin 4  | not available |  Clock 1 center | - |
+| Seat 1338 (G11) | skin 4  | not available |  Clock 1 hours | - |
+| Seat 1338 (G11) | skin 4  | not available |  Clock 1 seconds | - |
+| Seat 1338 (G11) | skin 4  | img_1907.png |  Clock 2 background  | 287 x 287 |
+| Seat 1338 (G11) | skin 4  | img_681.png |  Clock 2 center | 43 x 43 |
+| Seat 1338 (G11) | skin 4  | img_1487.png |  Clock 2 hours | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1486.png |  Clock 2 minutes | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1485.png |  Clock 2 seconds | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1906.png |  Clock 3 background  | 287 x 287 |
+| Seat 1338 (G11) | skin 4  | not available |  Clock 3 center | - |
+| Seat 1338 (G11) | skin 4  | img_1476.png |  Clock 3 hours | 42 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1477.png |  Clock 3 minutes | 42 x 287 |
+| Seat 1338 (G11) | skin 4  | not available |  Clock 3 seconds | - |
+| Seat 1338 (G11) | skin 4  | img_1902.png |  Clock 4 background  | 287 x 287 |
+| Seat 1338 (G11) | skin 4  | img_680.png |  Clock 4 center | 43 x 43 |
+| Seat 1338 (G11) | skin 4  | img_1484.png |  Clock 4 hours | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1483.png |  Clock 4 minutes | 43 x 287 |
+| Seat 1338 (G11) | skin 4  | img_1482.png |  Clock 4 seconds | 43 x 287 |
 | Skoda 1440 (G13) | skin 1  | img_2148.png |  Clock 1 background  | 384 x 384 |
 | Skoda 1440 (G13) | skin 1  | img_899.png |  Clock 1 center  | 58 x 58 |
 | Skoda 1440 (G13) | skin 1  | img_1750.png |  Clock 1 seconds  | 58 x 384 |
