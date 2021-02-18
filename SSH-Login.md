@@ -1,0 +1,44 @@
+MIB2 High units by default only allow telnet console access over an appropriate USB Ethernet device.
+This requires having the full-function USB port installed in your car, purchasing one of the allowed USB ethernet devices and also knowing the root password for your particular version of firmware.
+
+The MIB2 High Toolbox includes a function to install an sshd server which can then be accessed over wifi as well as the ethernet port, meaning you no longer need to purchase a suitable ethernet adapter.
+
+The sshd installer can also inject your own SSH RSA public key to allow root login securely while avoiding the need to find a suitable login password. This key should be generated with openssh tools.
+
+On a linux / WSL system, if you haven't already created an ssh login key, this can be done as such
+```
+ssh-keygen -t rsa
+```
+Once that's done, the public key can be found at: `~/.ssh/id_rsa.pub`  
+
+This file should be copied to the `Custom` folder on the SD card where you've copied the Toolbox.
+Then plug the SD card into the unit where you've already installed the Toolbox, bring up the mqbcoding green menu and go to `customization -> advanced -> Install SSHD service`
+
+Once that's done, make sure you can connect to the car on wifi (either client or hotspot as configured through it's normal settings screen) or with a suitable ethernet adapter.
+
+You can then check the ip address of the unit in the standard green menu `production -> mmx_prod -> ip-setting_prod -> IP-Address` 
+
+The `mlan0: inet 192.168.0.20 netmask 0xffffff00 broadcast 192.168.0.255`  line shows your wifi client address if used (in my case 192.168.0.20).
+
+If you're using wifi hotspot, the address you need is on the line:  
+`uap0: inet 10.173.189.1 ...`
+
+If you've got the ethernet adapter, the address will be similarly on the `en0:` line (you may need to scroll down to see this one).
+
+Then from your computer which is connected to the same network, you should be able to simply connect like so:
+```
+ssh root@192.168.0.20
+      ___           _ _   __  __ ___ _____
+     /   |_   _  __| (_) |  \/  |_ _|  _  \
+    / /| | | | |/ _  | | | |\/| || || |_)_/
+   / __  | |_| | (_| | | | |  | || || |_) \
+  /_/  |_|__,__|\__,_|_| |_|  |_|___|_____/
+
+root@mmx:/mnt/app/root>
+```
+
+You can also scp files onto the unit, though make sure there's write access on the drive being copied to, eg
+```
+ssh root@192.168.0.20 mount -uw /mnt/app
+scp ./local_file root@192.168.0.20:/mnt/app/root/
+```
