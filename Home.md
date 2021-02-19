@@ -1,8 +1,9 @@
 Welcome to the MIB2-High toolbox wiki!
 
 # Research:
-- [Resarching the MIB filesystems](https://github.com/jilleb/mib2-toolbox/wiki/Research)
+- [Resarching the MIB filesystems for Navigation](https://github.com/jilleb/mib2-toolbox/wiki/Navigation)
 - [SSH Login](https://github.com/jilleb/mib2-toolbox/wiki/SSH-Login)
+- [Alternative network adapters](https://github.com/jilleb/mib2-toolbox/wiki/Alternative-network-adapters)
 
 # Modifications:
 - [Replace clocks by famous clock/watch brands](https://github.com/jilleb/mib2-toolbox/wiki/Graphics-modification:-Famous-clocks)
