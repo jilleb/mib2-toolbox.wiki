@@ -25,9 +25,18 @@ If you're using wifi hotspot, the address you need is on the line:
 
 If you've got the ethernet adapter, the address will be similarly on the `en0:` line (you may need to scroll down to see this one).
 
-Then from your computer which is connected to the same network, you should be able to simply connect like so:
+Ensure your computer is connected to the same network, you can double check this by trying to ping the target address:
 ```
-ssh root@192.168.0.20
+ping 192.168.0.20
+PING 192.168.0.20 (192.168.0.241) 56(84) bytes of data.
+64 bytes from 192.168.0.20: icmp_seq=1 ttl=254 time=180 ms
+64 bytes from 192.168.0.20: icmp_seq=2 ttl=254 time=161 ms
+64 bytes from 192.168.0.20: icmp_seq=3 ttl=254 time=143 ms
+```
+
+Then you can try to connect to the unit with ssh. Make sure the ssh is from the same environment you used for the ssh key above:
+```
+ssh -i ~/.ssh/id_rsa root@192.168.0.20
       ___           _ _   __  __ ___ _____
      /   |_   _  __| (_) |  \/  |_ _|  _  \
     / /| | | | |/ _  | | | |\/| || || |_)_/
@@ -36,6 +45,8 @@ ssh root@192.168.0.20
 
 root@mmx:/mnt/app/root>
 ```
+
+If that works, you shouldn't need the `-i ~/.ssh/id_rsa` in future, just use `ssh root@192.168.0.20`
 
 You can also scp files onto the unit, though make sure there's write access on the drive being copied to, eg
 ```
