@@ -53,3 +53,14 @@ You can also scp files onto the unit, though make sure there's write access on t
 ssh root@192.168.0.20 mount -uw /mnt/app
 scp ./local_file root@192.168.0.20:/mnt/app/root/
 ```
+
+The main file partitions on the unit are all read-only by default. If you'd like to enable writing to them automatically on ssh use, run the following commands from the MIB console once logged in:
+```
+mount -uw /net/mmx/mnt/app
+echo "/bin/mount -uw /net/mmx/fs/sda0 2>/dev/null" >> /net/mmx/mnt/app/root/.profile
+echo "/bin/mount -uw /net/mmx/fs/sda1 2>/dev/null" >> /net/mmx/mnt/app/root/.profile
+echo "/bin/mount -uw /mnt/app" >> /net/mmx/mnt/app/root/.profile
+echo "/bin/mount -uw /mnt/system" >> /net/mmx/mnt/app/root/.profile
+mount -ur /net/mmx/mnt/app
+```
+This will also make scp file management with a tool like WinSCP automatic as it will trigger this in the background automatically. If using scp on the command line however you'll still need to login with ssh at least once beforehand (per mib reboot) to trigger this.
