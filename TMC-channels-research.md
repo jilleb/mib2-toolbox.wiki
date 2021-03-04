@@ -63,7 +63,7 @@ There are several possible TMC channel values. The values somehow slightly chang
 | 32783 | X |   | X |   | X  | X  |   | X | X |   |   |   | X | X |   |
 | 32784 | X |   | X | X | X* | X  |   | X | X |   |   |   |   |   |   |
 | 32785 | X |   | X |   | X* | X  |   | X | X |   | X |   |   |   |   |
-| 32786 | X | X | X |   | X* | X  |   | X | X |   | X |   |   |   |   |
+| 32786 | X | X | X |   | X* | X  |   | X | X |   |   |   |   |   |   |
 | 32787 | X |   | X |   | X* |    |   |   |   |   |   |   |   |   |   |
 | 32788 | X |   | X |   |    |    | X |   |   |   |   |   |   |   |   |
 | 32789 | X |   | X |   |    | X  |   |   |   |   |   |   |   |   |   |
