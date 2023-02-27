@@ -49,7 +49,7 @@ root@mmx:/mnt/app/root>
 If that works, you shouldn't need the `-i ~/.ssh/id_rsa` in future, just use `ssh root@192.168.0.20`
 
 Depending on your linux distributions / ssh settings you may need to adjust the ciphers being used as the MIB unit is _very_ old.
-These can be configured in your ~/.ssh/config file, eg.
+These can be configured in your `~/.ssh/config` file, eg.
 ```
 Host mib
   StrictHostKeyChecking no
