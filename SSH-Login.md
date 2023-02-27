@@ -48,6 +48,19 @@ root@mmx:/mnt/app/root>
 
 If that works, you shouldn't need the `-i ~/.ssh/id_rsa` in future, just use `ssh root@192.168.0.20`
 
+Depending on your linux distributions / ssh settings you may need to adjust the ciphers being used as the MIB unit is _very_ old.
+These can be configured in your ~/.ssh/config file, eg.
+```
+Host mib
+  StrictHostKeyChecking no
+  Hostname 192.168.0.20
+  User root
+  HostKeyAlgorithms +ssh-rsa
+  PubkeyAcceptedAlgorithms +ssh-rsa
+```
+
+With this added to the config file you can now just `ssh mib` to connect.
+
 You can also scp files onto the unit, though make sure there's write access on the drive being copied to, eg
 ```
 ssh root@192.168.0.20 mount -uw /mnt/app
